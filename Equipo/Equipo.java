@@ -17,24 +17,20 @@ public class Equipo {
         }
 
         Set<String> jugadoresUnicos = new HashSet<>(jugadores);
-        jugadoresUnicos.add("Antonio");
-        jugadoresUnicos.add("Fernando");
-        jugadoresUnicos.add("Antonio");
-        jugadoresUnicos.add("Manolo");
-        jugadoresUnicos.add("Marcos");
-
+    
         System.out.println("Tenemos un total de " + jugadoresUnicos.size() + " jugadores unicos en el equipo.");
 
-        Map<String, Integer> jugadoresDorsal = new HashMap<>(jugadores);
+        Map<String, Integer> jugadoresDorsal = new HashMap<>();
         jugadoresDorsal.put("Antonio", 10);
         jugadoresDorsal.put("Fernando", 7);
         jugadoresDorsal.put("Manolo", 5);
         jugadoresDorsal.put("Casimiro", 66);
 
         System.out.println("El dorsal de Antonio es el : " + jugadoresDorsal.get("Antonio"));
-        System.out.println("¿Tenemos en plantilla algun jugador que se llame luis? " + jugadoresDorsal.containsKey("Luis"));
+        System.out.println(
+                "¿Tenemos en plantilla algun jugador que se llame luis? " + jugadoresDorsal.containsKey("Luis"));
         for (String jugador : jugadoresDorsal.keySet()) {
-            
+
             System.out.println(jugador + " lleva el dorsal: " + jugadoresDorsal.get(jugador));
         }
     }
