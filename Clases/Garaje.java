@@ -12,7 +12,6 @@ public class Garaje {
         coche3.acelerar(80);
         coche2.frenar(60);
         coche1.frenar(500);
-    
 
         coche1.mostrarInformacion();
         coche2.mostrarInformacion();
@@ -22,6 +21,12 @@ public class Garaje {
         System.out.println("Velocidad del coche 2: " + coche2.getVelocidad() + " km/h");
         System.out.println("Batería del coche 3: " + coche3.getBatería() + "%");
 
+        try {
+            coche1.acelerar(-10);
+        } catch (IllegalArgumentException e) {
+            System.out.println("Error: " + e.getMessage());
+        }
+
     }
-    
+
 }

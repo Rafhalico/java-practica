@@ -13,14 +13,14 @@ public class Coche {
 
     public void acelerar(int incremento) {
         if (incremento < 0) {
-            return; 
+            throw new IllegalArgumentException("El incremento no puede ser negativo"); 
         }
         velocidad += incremento;
     }
 
     public void frenar(int decremento) {
         if (decremento < 0) {
-            return; 
+            throw new IllegalArgumentException("El incremento no puede ser negativo");
         }
         velocidad -= decremento;
         if (velocidad < 0) {
